@@ -1,0 +1,337 @@
+{
+  "userInfo": {
+    "username": "lgdst2vdsruu9ccyxbczghlfvjv2.shopix.me",
+    "userInfo": {
+      "id": "lgdst2vDsrUu9cCyxBCZGHlFvjv2",
+      "username": "idanitzhak",
+      "name": "עידן פתרונות ויזמות",
+      "email": "idan.itzhak1991@gmail.com",
+      "imageURL": "",
+      "phone": "+972549392221",
+      "business": true,
+      "bio": "עידן פתרונות ויזמות מתמחה במתן שירותי ניקיון מתקדמים בלחץ מים גבוה למגוון רחב של לקוחות – פרטיים, עסקיים ומוסדיים. השירותים שלנו כוללים ניקיון חניונים, מוסדות, דירות לאחר מסירה, חזיתות ואחזקת מבנים – תוך הקפדה על איכות ביצוע, ציוד טכנולוגי מתקדם ושירות אדיב ומדויק.\n\nאנו מביאים איתנו ניסיון, מקצועיות ועמידה בסטנדרטים הגבוהים ביותר של ניקיון ותחזוקה. כל לקוח זוכה להתאמה אישית של השירות בהתאם לצרכיו, על מנת לספק תוצאה מיטבית ופתרון כולל לאורך זמן.",
+      "overview": "שירותי ניקיון מתקדמים בלחץ מים גבוה לחניונים, מוסדות, דירות, חזיתות ואחזקת מבנים, באיכות בלתי מתפשרת ובסטנדרט מקצועי גבוה.",
+      "cover": "https://firebasestorage.googleapis.com/v0/b/pod-application.appspot.com/o/coverImages%2F989fc357-d8b3-4d18-8802-e7383d982c86.webp?alt=media&token=c9f9c3dc-f45e-4481-9f00-48bc993b3b63&style=whatsapp",
+      "domain": "lgdst2vdsruu9ccyxbczghlfvjv2.shopix.me",
+      "lastUpdateDate": null,
+      "hasRole": null,
+      "partner": "ohad"
+    }
+  },
+  "business": {
+    "businessId": "lgdst2vDsrUu9cCyxBCZGHlFvjv2",
+    "isLoaded": true,
+    "businessData": {
+      "approvedUnpaid": 0,
+      "deliveryMethod": [],
+      "customTheme": {
+        "palette": {
+          "primary": {
+            "main": "#a98d80"
+          }
+        }
+      },
+      "openingHours": [
+        {
+          "open": false
+        },
+        {
+          "open": false
+        },
+        {
+          "open": false
+        },
+        {
+          "open": false
+        },
+        {
+          "open": false
+        },
+        {
+          "open": false
+        },
+        {
+          "open": false
+        }
+      ],
+      "steps": [],
+      "pendingUnpaid": 0,
+      "pickupLocations": [],
+      "facebook": "",
+      "instagram": "",
+      "whatsapp": "https://api.whatsapp.com/send?phone=972549392221",
+      "embed": "",
+      "paymentKey": "",
+      "numberPayments": 1,
+      "invoiceType": "receipt",
+      "plan": "free-annual",
+      "theme": "zebra",
+      "terms": "",
+      "lang": "he",
+      "announcement": "",
+      "fab": {
+        "whatsapp": true
+      },
+      "googleConsole": "<meta name=\"google-site-verification\" content=\"btI5zqYRwbdd-4t1DIJsTbniTI121KFeVdQQiwB4R0c\" />",
+      "status": "active",
+      "nextPaymentDate": 1792768225724
+    }
+  },
+  "businessSections": {
+    "businessId": "lgdst2vDsrUu9cCyxBCZGHlFvjv2",
+    "sections": [
+      {
+        "key": "https://firebasestorage.googleapis.com/v0/b/pod-application.appspot.com/o/categories%2F4f52cf97-7d6b-4af5-ae16-ec7e5a6bf83d.webp?alt=media&token=b6827b5f-5818-44e3-ae5e-482a3fbe769f",
+        "secondary": "החזון שלנו הוא לספק שירותי ניקיון מתקדמים שישדרגו כל סביבה – מבנייני מגורים ועד למוסדות ציבוריים, תוך שילוב של טכנולוגיה חדשנית, חומרי ניקוי איכותיים וצוות מנוסה. אנו שואפים להעניק ללקוחותינו חוויית שירות יוצאת דופן ואמינות גבוהה לכל אורך הדרך.\n\nמאחורי עידן פתרונות ויזמות עומד אדם שחי את התחום ובחר להקים עסק מתוך מטרה אחת ברורה – להוביל את שוק הניקיון המקצועי ולספק פתרונות יעילים, מהירים ואיכותיים במינימום טרחה ללקוח.",
+        "type": "promo",
+        "value": "קצת עלינו || עידן פתרונות ויזמות"
+      },
+      {
+        "key": "-OjyRIrmvBewmKA1ETCQ",
+        "type": "featured"
+      },
+      {
+        "key": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MTY1OTl8MHwxfHNlYXJjaHwxfHxhZ3JlZW1lbnR8ZW58MHx8fHwxNzY5NTEyMDUwfDA&ixlib=rb-4.1.0&q=80&w=1080&alt=agreement",
+        "ref": "https://api.whatsapp.com/send?phone=972549392221",
+        "secondary": "הגעתם למקום הנכון! אנחנו מזמינים אתכם ליצור קשר כדי לשמוע פרטים נוספים",
+        "type": "banner",
+        "value": "מחפשים חברת ניקיון אמינה וטובה?"
+      },
+      {
+        "type": "categories"
+      },
+      {
+        "key": "-OjyRIrmvBewmKA1ETCR",
+        "type": "featured"
+      },
+      {
+        "type": "about"
+      },
+      {
+        "key": "https://images.unsplash.com/photo-1516387938699-a93567ec168e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MTY1OTl8MHwxfHNlYXJjaHwyNHx8Y29udGFjdHxlbnwwfHx8fDE3Njk1MTE4NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080&alt=contact",
+        "ref": "https://api.whatsapp.com/send?phone=972549392221",
+        "secondary": "מתעניינים? רוצים לשמוע עוד פרטים? יכולים ליצור קשר - לחצו על הקישור",
+        "type": "banner",
+        "value": "לפרטים נוספים - צרו קשר"
+      }
+    ]
+  },
+  "categories": {
+    "ids": [
+      "lgdst2vDsrUu9cCyxBCZGHlFvjv2",
+      "-OjyRIrmvBewmKA1ETCO",
+      "-OjyRIrmvBewmKA1ETCP",
+      "-OjyRIrmvBewmKA1ETCQ",
+      "-OjyRIrmvBewmKA1ETCR"
+    ],
+    "entities": {
+      "lgdst2vDsrUu9cCyxBCZGHlFvjv2": {
+        "id": "lgdst2vDsrUu9cCyxBCZGHlFvjv2",
+        "title": "קטלוג האתר",
+        "description": null,
+        "view": "grid",
+        "image": null,
+        "parentId": "",
+        "products": [],
+        "categories": [
+          "-OjyRIrmvBewmKA1ETCO",
+          "-OjyRIrmvBewmKA1ETCP"
+        ],
+        "metaTitle": "",
+        "metaDescription": "",
+        "locked": null
+      },
+      "-OjyRIrmvBewmKA1ETCO": {
+        "id": "-OjyRIrmvBewmKA1ETCO",
+        "title": "שירותי העסק",
+        "description": null,
+        "view": "grid",
+        "image": "https://images.unsplash.com/photo-1669101602108-fa5ba89507ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MTY1OTl8MHwxfHNlYXJjaHw2fHxjbGVhbmluZyUyMHNlcnZpY2VzfGVufDB8fHx8MTc2OTUxMDk2MHww&ixlib=rb-4.1.0&q=80&w=1080&alt=cleaning+services",
+        "parentId": "lgdst2vDsrUu9cCyxBCZGHlFvjv2",
+        "products": [],
+        "categories": [],
+        "metaTitle": "",
+        "metaDescription": "",
+        "locked": null
+      },
+      "-OjyRIrmvBewmKA1ETCP": {
+        "id": "-OjyRIrmvBewmKA1ETCP",
+        "title": "בלוג ומאמרים",
+        "description": null,
+        "view": "grid",
+        "image": "https://firebasestorage.googleapis.com/v0/b/pod-application.appspot.com/o/categories%2F24b14e42-9377-43ee-a238-920ea276a468.webp?alt=media&token=b1133187-ac46-4709-b0b3-bcbd6a3d0236",
+        "parentId": "lgdst2vDsrUu9cCyxBCZGHlFvjv2",
+        "products": [],
+        "categories": [],
+        "metaTitle": "",
+        "metaDescription": "",
+        "locked": null
+      },
+      "-OjyRIrmvBewmKA1ETCQ": {
+        "id": "-OjyRIrmvBewmKA1ETCQ",
+        "title": "שירותים מובילים",
+        "description": null,
+        "view": "grid",
+        "image": null,
+        "parentId": "",
+        "products": [
+          {
+            "id": "-OjyRIwlwhwkJjjs1Lbg",
+            "business_searchTitle": "lgdst2vDsrUu9cCyxBCZGHlFvjv2_נקיון חניונים",
+            "categoryId": "-OjyRIrmvBewmKA1ETCO",
+            "createdAt": 1769500393989,
+            "description": "<h2>הפתרון האולטימטיבי לחניונים נקיים</h2>\n<p>חניונים הם חללים ציבוריים מועדים ללכלוך קשה — שמן, לכלוך כבד, אבק, פסולת יבשה ורטובה ועוד. אנחנו בעידן פתרונות ויזמות מתמחים בנקיון חניונים בלחץ מים גבוה, תוך שימוש במכונות תעשייתיות מתקדמות שמסירות את הלכלוך העיקש ביותר מבלי לפגוע ברצפה או במבנה. השירות כולל ניקוי יסודי של כל שטח החניון: הרצפה, העמודים, הקירות, אזורי הולכי רגל ועוד.</p>\n<h2>ניקיון יסודי שמחזיק לאורך זמן</h2>\n<p>הודות לטכנולוגיה החדשנית שלנו ולצוות המקצועי, אנו מספקים תוצאה שלא רק נראית מצוין אלא גם נשמרת לאורך זמן. הניקיון התדיר של חניונים תורם לשמירה על ערך הנכס, מונע החלקות ופציעות, ומשדר תחושת סדר ובטיחות למשתמשי החניון. השירות מותאם לכל סוגי החניונים – פרטיים, מסחריים וציבוריים – עם אפשרות לעבודה בשעות לא שגרתיות בהתאם לצורך.</p>",
+            "images": [
+              "https://firebasestorage.googleapis.com/v0/b/pod-application.appspot.com/o/product%2F44cb31b2-01c8-4ec5-bbc9-a619b2e8f04b.webp?alt=media&token=ba3046ca-a834-4174-9108-ee57d7ad4de0",
+              "https://firebasestorage.googleapis.com/v0/b/pod-application.appspot.com/o/product%2F218f98b4-2292-477f-a9e4-f249d603d88e.webp?alt=media&token=baa08b06-261b-4d93-ab6d-76755e79d448"
+            ],
+            "title": "נקיון חניונים",
+            "updatedAt": 1769512130332,
+            "selections": []
+          },
+          {
+            "id": "-OjyRIwmeMbY8P-Wh6wj",
+            "business_searchTitle": "lgdst2vDsrUu9cCyxBCZGHlFvjv2_נקיון דירות",
+            "categoryId": "-OjyRIrmvBewmKA1ETCO",
+            "createdAt": 1769500393858,
+            "description": "<h2>ניקיון דירות לאחר שיפוץ או מסירה</h2>\n<p>עוברים לדירה חדשה? סיימתם שיפוץ? עידן פתרונות ויזמות כאן כדי להפוך את המעבר שלכם לנעים ונקי באמת. אנו מציעים שירות ניקיון דירות יסודי ומקיף במיוחד, שכולל הסרת אבק בנייה, ניקוי חלונות, דלתות, ארונות, מסילות, רשתות, כלים סניטריים, ריצוף ועוד. השירות כולל ניקוי יסודי של כל פינה – כולל כאלה שבדרך כלל מתפספסות – כדי להבטיח לכם התחלה חדשה ונעימה באמת.</p>\n<h2>חומרי ניקוי איכותיים ותוצאה מבריקה</h2>\n<p>אנו משתמשים בחומרי ניקוי איכותיים וידידותיים לסביבה, בציוד מתקדם ועם צוות מנוסה שמבצע עבודה מקצועית תוך הקפדה על כל פרט. השירות מתאים לדירות חדשות מקבלן, דירות יד שנייה, או דירות לאחר שיפוץ. הניקיון שלנו יוצר מראה מבריק ורענן, ממש כמו חדש.</p>",
+            "images": [
+              "https://firebasestorage.googleapis.com/v0/b/pod-application.appspot.com/o/product%2Fd0b32164-c179-451f-830c-fa69a7494a1e.webp?alt=media&token=53564363-f673-4b0c-aa86-bfb5d3b2f62c"
+            ],
+            "title": "נקיון דירות",
+            "updatedAt": 1769512252503,
+            "selections": []
+          },
+          {
+            "id": "-OjyRIwmeMbY8P-Wh6wk",
+            "business_searchTitle": "lgdst2vDsrUu9cCyxBCZGHlFvjv2_אחזקת מבנים",
+            "categoryId": "-OjyRIrmvBewmKA1ETCO",
+            "createdAt": 1769500393923,
+            "description": "<h2>שירות אחזקת מבנים כולל ואיכותי</h2>\n<p>תחזוקה נכונה של מבנים מבטיחה שמירה על ערך הנכס, נראות ייצוגית, ובטיחות הדיירים או המשתמשים. אנו מציעים שירותי אחזקת מבנים בהתאמה אישית: מניקיון שוטף של שטחים ציבוריים, דרך בדיקות תקינות מערכות, תיקונים קלים וניהול ספקים – הכל תחת קורת גג אחת. השירות מיועד למבנים פרטיים, מסחריים ומוסדיים, ומבוצע ברמה מקצועית גבוהה ועם זמינות מלאה לצרכים שוטפים או דחופים.</p>\n<h2>שקט תפעולי לאורך כל השנה</h2>\n<p>השירות שלנו מבוסס על סדר, מקצועיות ושקיפות מלאה מול הלקוח. אנו מציעים חבילות אחזקה קבועות או שירותים לפי קריאה, עם אפשרות לדיווחים תקופתיים, מענה מהיר לתקלות, וניהול כולל של סביבת המבנה. כך אתם מקבלים שקט תפעולי ומבנה מתוחזק ומרשים לאורך זמן.</p>",
+            "images": [
+              "https://firebasestorage.googleapis.com/v0/b/pod-application.appspot.com/o/product%2Ff051578e-e364-4626-a8fc-6f0cbbfb7bf8.webp?alt=media&token=b1b25ff3-efa6-4788-aad0-39cb9723035d"
+            ],
+            "title": "אחזקת מבנים",
+            "updatedAt": 1769510552324,
+            "selections": []
+          },
+          {
+            "id": "-OjyRIwnbSVHYgGBN4bu",
+            "business_searchTitle": "lgdst2vDsrUu9cCyxBCZGHlFvjv2_נקיון חזיתות",
+            "categoryId": "-OjyRIrmvBewmKA1ETCO",
+            "createdAt": 1769500393966,
+            "description": "<h2>חזית נקייה – כרטיס הביקור של המבנה</h2>\n<p>חזית הבניין היא הדבר הראשון שכל אדם רואה, ולכן חשוב לשמור עליה נקייה, מרשימה ומטופחת. עם השנים, אבק, עשן, פיח ולכלוך מצטברים וגורמים לחזית להיראות מוזנחת. עידן פתרונות ויזמות מציעה שירות ניקיון חזיתות בלחץ מים גבוה, שמסיר בעדינות וביסודיות את כל שכבות הלכלוך, בלי לפגוע בחומרי הגמר של הבניין.</p>\n<h2>שילוב של ניסיון, ציוד מתאים ודיוק</h2>\n<p>אנו מבצעים את הניקוי בעזרת במות הרמה או טיפוס חבלים, בהתאם לגובה ומבנה החזית, תוך שמירה על כל כללי הבטיחות. התוצאה – חזית מבריקה שמחזירה את הבניין למראה הראשוני והנקי שלו. השירות מתאים לבנייני מגורים, משרדים, מבני ציבור ועוד, ומותאם לכל סוגי החומרים – שיש, זכוכית, אלומיניום ועוד.</p>",
+            "images": [
+              "https://images.unsplash.com/photo-1622123529877-276d00b9d84e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MTY1OTl8MHwxfHNlYXJjaHwxfHxmYWNhZGUlMjBjbGVhbmluZ3xlbnwwfDB8fHwxNzY5NTAwMzkzfDA&ixlib=rb-4.1.0&q=80&w=1080&alt=facade+cleaning",
+              "https://firebasestorage.googleapis.com/v0/b/pod-application.appspot.com/o/product%2F1a5ebd78-0c90-4374-8b2d-cdd863a76e84.webp?alt=media&token=bc29d78a-391e-45f8-b4cc-88a0cd3e2da0",
+              "https://firebasestorage.googleapis.com/v0/b/pod-application.appspot.com/o/product%2Fb5de08a4-e1e4-4410-b0a0-6f8bcc7b84a4.webp?alt=media&token=3b7c3249-0442-4e82-a650-d789b18bff1a"
+            ],
+            "title": "נקיון חזיתות",
+            "updatedAt": 1769512150026,
+            "selections": []
+          },
+          {
+            "id": "-OjyRIwlwhwkJjjs1Lbh",
+            "business_searchTitle": "lgdst2vDsrUu9cCyxBCZGHlFvjv2_נקיון מוסדות",
+            "categoryId": "-OjyRIrmvBewmKA1ETCO",
+            "createdAt": 1769500393942,
+            "description": "<h2>שירותי ניקיון מוסדות עם אפקט מרשים</h2>\n<p>ניקיון מוסדות הוא עניין של בריאות, סדר ורושם ראשוני. אנו מתמחים בניקיון מוסדות חינוך, מבני ציבור, בתי חולים, משרדים גדולים ועוד. השירות כולל ניקוי כללי ועמוק של חללים פנימיים וחיצוניים, כולל אזורים קשים לגישה, רצפות, חדרי מדרגות, שירותים, קירות, חלונות ועוד. כל העבודה מתבצעת בציוד מקצועי ובלחץ מים גבוה שמבטיח תוצאות איכותיות תוך שמירה על סביבת עבודה בטוחה ונעימה.</p>\n<h2>התאמה מלאה לצרכים של כל מוסד</h2>\n<p>אנו מבינים שלכל מוסד יש צרכים שונים – שעות פעילות, עומס משתמשים, דרישות תחזוקה ועוד. לכן, השירות שלנו מותאם אישית ומבוצע על פי לוח זמנים קבוע או חד פעמי. אנו מקפידים על שימוש בחומרי ניקוי בטוחים ואפקטיביים, ומספקים מענה מהיר וגמיש לפי הדרישות המשתנות של הלקוח.</p>",
+            "images": [
+              "https://firebasestorage.googleapis.com/v0/b/pod-application.appspot.com/o/product%2Fc39b448b-a4b7-4df8-941c-948b132161ec.webp?alt=media&token=8d786426-860a-45f8-be38-e89e4b61312c"
+            ],
+            "title": "נקיון מוסדות",
+            "updatedAt": 1769510450437,
+            "selections": []
+          }
+        ],
+        "categories": [],
+        "metaTitle": "",
+        "metaDescription": "",
+        "locked": null
+      },
+      "-OjyRIrmvBewmKA1ETCR": {
+        "id": "-OjyRIrmvBewmKA1ETCR",
+        "title": "אולי יעניין אותך...",
+        "description": null,
+        "view": "grid",
+        "image": null,
+        "parentId": "",
+        "products": [
+          {
+            "id": "-OjyRJ74A1--cxAZ6wA2",
+            "business_searchTitle": "lgdst2vDsrUu9cCyxBCZGHlFvjv2_היתרונות של ניקיון חניונים בלחץ מים גבוה",
+            "categoryId": "-OjyRIrmvBewmKA1ETCP",
+            "createdAt": 1769500394149,
+            "description": "<h2>שמירה על סביבת חניה נקייה ובטוחה</h2>\n<p>חניונים ציבוריים ופרטיים הם בין האזורים הכי עמוסים בשימוש יומיומי – רכבים נכנסים ויוצאים ללא הפסקה, והשפעת הלכלוך, השמן, האבק והזיהום באה לידי ביטוי באופן מובהק. ניקיון חניונים בלחץ מים גבוה הוא פתרון יעיל ומקצועי להתמודדות עם הלכלוך המצטבר באזורים אלה. השיטה מבוססת על התזת מים בעוצמה גבוהה שמסירה לכלוך עיקש משטחים קשים כמו בטון, אספלט ורצפת אפוקסי.</p>\n<h2>שיפור תדמית הנכס ושמירה על ערך המקום</h2>\n<p>חניון נקי מעביר תחושת סדר, בטיחות ואיכות – במיוחד כאשר מדובר בחניונים צמודים לבנייני מגורים, מרכזים מסחריים או מוסדות. השימוש בלחץ מים גבוה תורם לניקיון יסודי ומהיר, חוסך שימוש בחומרים כימיים חזקים, ומתאים גם לשטחים גדולים במיוחד. יתרון נוסף הוא האפשרות לעבוד בזמנים גמישים – בלילה או בסופי שבוע – כך שהשירות אינו פוגע בשגרת הפעילות של המשתמשים במקום.</p>\n<h2>שירותי ניקיון חניונים שמותאמים לצרכי הלקוח</h2>\n<p>עידן פתרונות ויזמות מציעה ניקיון חניונים בהתאמה מלאה לצרכים – באופן חד פעמי או לפי לוח זמנים קבוע, עם ציוד טכנולוגי מתקדם וצוות מנוסה. בזכות השירות, תוכלו ליהנות מסביבה מטופחת ונקייה, המשפיעה באופן חיובי על תדמית הבניין ועל שביעות הרצון של המשתמשים בו.</p>",
+            "images": [
+              "https://firebasestorage.googleapis.com/v0/b/pod-application.appspot.com/o/product%2Fa9d33ead-115b-43f0-8aa5-ca32864d9b60.webp?alt=media&token=65bfc4f3-fa45-4a5c-af57-1690dc37f124"
+            ],
+            "title": "היתרונות של ניקיון חניונים בלחץ מים גבוה",
+            "updatedAt": 1769511070372,
+            "selections": []
+          },
+          {
+            "id": "-OjyRJ74A1--cxAZ6wA3",
+            "business_searchTitle": "lgdst2vDsrUu9cCyxBCZGHlFvjv2_איך לבחור חברת ניקיון למוסדות ציבוריים?",
+            "categoryId": "-OjyRIrmvBewmKA1ETCP",
+            "createdAt": 1769500394151,
+            "description": "<h2>ניקיון מוסדי – הרבה יותר מספונג'ה</h2>\n<p>מוסדות ציבוריים כמו בתי ספר, מתנ”סים, מרכזים קהילתיים ובתי חולים זקוקים לשירותי ניקיון מקצועיים, עקב תנועה גבוהה של אנשים ושמירה על בריאות הציבור. הבחירה בחברת ניקיון למוסדות צריכה להתבסס על פרמטרים חשובים, מעבר למחיר. הצוות המנקה חייב להיות מנוסה, מאורגן, ובעל הבנה בצרכים הספציפיים של המוסד.</p>\n<h2>מה לבדוק לפני שמזמינים?</h2>\n<p>ראשית, חשוב לבדוק את הזמינות של החברה ואת ההתאמה שלה ללוח הזמנים של המוסד. שנית, יש לוודא שימוש בחומרי ניקוי איכותיים ובטוחים – במיוחד באזורים רגישים כמו גני ילדים או חדרי אוכל. חשוב גם לבחון אם החברה מציעה פיקוח שוטף, תגובה מהירה לתקלות או מקרים מיוחדים, ודוחות תקופתיים להבטחת איכות השירות.</p>\n<h2>יתרון לעבודה עם חברה מנוסה</h2>\n<p>עידן פתרונות ויזמות מספקת שירותי ניקיון מוסדות בפריסה ארצית, עם צוותים מקצועיים וציוד ייעודי. אנו מציעים פתרונות גמישים, שירות קבוע או זמני, ומבטיחים סביבת לימודים, עבודה או טיפול נקייה, נעימה ומזמינה. בחירה נכונה בחברת ניקיון יכולה לחסוך הרבה כאב ראש ולשפר משמעותית את איכות השהייה במוסד.</p>",
+            "images": [
+              "https://firebasestorage.googleapis.com/v0/b/pod-application.appspot.com/o/product%2F6ebe6bd4-987c-4b6b-9adf-9fe7bf4d3be6.webp?alt=media&token=2edba483-2f37-421a-8977-6d9722b7f4f8"
+            ],
+            "title": "איך לבחור חברת ניקיון למוסדות ציבוריים?",
+            "updatedAt": 1769510924244,
+            "selections": []
+          },
+          {
+            "id": "-OjyRJ74A1--cxAZ6wA4",
+            "business_searchTitle": "lgdst2vDsrUu9cCyxBCZGHlFvjv2_הכנת דירה למסירה – שלבים קריטיים בתהליך ניקיון יסודי",
+            "categoryId": "-OjyRIrmvBewmKA1ETCP",
+            "createdAt": 1769500394154,
+            "description": "<h2>למה חשוב לנקות דירה לפני מסירה?</h2><p>דירה חדשה מקבלן או לאחר שיפוץ נראית יפה – אבל במקרים רבים, מסתתרים בה אבק, שאריות צבע, טיח, לכלוך סמוי וכתמים שמונעים מהדירה להיות באמת מוכנה לאכלוס. שירות ניקיון דירות לפני מסירה מבטיח שהלקוח יקבל את הדירה במצב נקי, מבריק ומזמין, ויהפוך את חווית הכניסה לבית החדש לנעימה ונקייה באמת.</p><h2>מה כולל ניקיון דירה מקצועי?</h2><p>ניקוי דירה לאחר שיפוץ או מסירה כולל בין היתר: ניקוי יסודי של חלונות, מסילות, ארונות, דלתות, רשתות, כלים סניטריים, ריצוף, קירות ועוד. חשוב במיוחד להסיר שאריות בנייה כמו כתמי צבע, אבק בנייה ולכלוך סמוי שמתיישב בפינות נסתרות. ניקיון מקצועי משאיר את הבית במצב מושלם – לא רק למראה, אלא גם לתחושה.</p><h2>שירות מותאם לצרכים שלכם</h2><p>עידן פתרונות ויזמות מספקת שירותי ניקיון דירות בהתאמה אישית, עם ציוד מתקדם וחומרי ניקוי איכותיים. הצוות שלנו מנוסה בטיפול בדירות מכל סוג – החל מדירות יוקרה ועד דירות סטנדרטיות. אנו מתחייבים לספק תוצאה מבריקה ותחושת התחדשות אמיתית, כך שהלקוח ייכנס לדירה עם חיוך ובתחושת ביטחון מלאה.</p>",
+            "images": [
+              "https://images.unsplash.com/photo-1758273238506-d6cca51665e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MTY1OTl8MHwxfHNlYXJjaHwyfHxhcGFydG1lbnQlMjBjbGVhbmluZ3xlbnwwfDB8fHwxNzY5NTAwMzkzfDA&ixlib=rb-4.1.0&q=80&w=1080&alt=apartment+cleaning"
+            ],
+            "title": "הכנת דירה למסירה – שלבים קריטיים בתהליך ניקיון יסודי",
+            "updatedAt": 1769500394154,
+            "selections": []
+          }
+        ],
+        "categories": [],
+        "metaTitle": "",
+        "metaDescription": "",
+        "locked": null
+      }
+    },
+    "categoriesLoaded": {
+      "lgdst2vDsrUu9cCyxBCZGHlFvjv2": {
+        "status": "loaded",
+        "didLoadAllProducts": true,
+        "productLastRank": 0
+      },
+      "-OjyRIrmvBewmKA1ETCQ": {
+        "status": "loaded",
+        "didLoadAllProducts": true,
+        "productLastRank": 4
+      },
+      "-OjyRIrmvBewmKA1ETCR": {
+        "status": "loaded",
+        "didLoadAllProducts": true,
+        "productLastRank": 2
+      },
+      "-OjyRIrmvBewmKA1ETCO": {
+        "status": "partiallyLoaded",
+        "didLoadAllProducts": false
+      },
+      "-OjyRIrmvBewmKA1ETCP": {
+        "status": "partiallyLoaded",
+        "didLoadAllProducts": false
+      }
+    },
+    "featuredCategories": [
+      "-OjyRIrmvBewmKA1ETCQ",
+      "-OjyRIrmvBewmKA1ETCR"
+    ],
+    "featuredCategoriesUid": "lgdst2vDsrUu9cCyxBCZGHlFvjv2"
+  }
+}
