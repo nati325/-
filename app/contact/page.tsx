@@ -1,107 +1,57 @@
 import React from 'react';
 import { businessInfo } from '@/data/siteData';
 import ContactForm from '@/components/ContactForm';
-import { Phone, Mail, MapPin, Clock, MessageCircle, Sparkles, CheckCircle2 } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock } from 'lucide-react';
+import WhatsAppIcon from '@/components/WhatsAppIcon';
+import TrackedWhatsAppLink from '@/components/TrackedWhatsAppLink';
 
 export const metadata = {
-  title: `צור קשר והצעת מחיר | ${businessInfo.name}`,
-  description: 'צרו קשר עם עידן פתרונות ויזמות להזמנת שירותי ניקיון בלחץ מים גבוה, ניקיון חניונים ואחזקת מבנים. טלפון: 054-9392221.',
+  title: `צור קשר`,
+  description: `צרו קשר עם ${businessInfo.name}. טלפון: ${businessInfo.phone}.`,
+  alternates: { canonical: '/contact' },
 };
 
 export default function ContactPage() {
   return (
-    <div className="py-12 space-y-16" dir="rtl">
-      {/* Header */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-500/10 border border-brand-400/30 text-brand-300 text-xs sm:text-sm font-bold mb-4">
-          <Sparkles className="w-4 h-4 text-brand-400" />
-          <span>זמינים לכל שאלה ובקשה</span>
+    <div className="pb-16" dir="rtl">
+      <section className="bg-white border-b border-[var(--line)] py-14 sm:py-16">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-ink mb-4">צור קשר</h1>
+          <p className="text-ink-soft text-lg leading-relaxed">
+            שאלה, תיאום או הצעת מחיר — אפשר בוואטסאפ, בטלפון או בטופס.
+          </p>
         </div>
-        <h1 className="text-3xl sm:text-5xl font-black text-white mb-6">
-          צור קשר עם {businessInfo.name}
-        </h1>
-        <p className="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
-          נשמח לשמוע מכם, להעניק ייעוץ מקצועי ולהתאים עבורכם הצעת מחיר מדויקת ללא כל התחייבות.
-        </p>
       </section>
 
-      {/* Main Grid: Details & Form */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
-          {/* Details Card */}
-          <div className="lg:col-span-5 space-y-6">
-            <div className="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-8 space-y-6 shadow-xl">
-              <h2 className="text-xl font-bold text-white border-b border-slate-800 pb-3">
-                ערוצי התקשרות ישירים
-              </h2>
-
-              <div className="space-y-4">
-                <a
-                  href={`tel:${businessInfo.phone}`}
-                  className="flex items-start gap-4 p-4 rounded-2xl bg-slate-950/80 border border-slate-800 hover:border-brand-500/40 transition-all text-white group"
-                >
-                  <div className="w-11 h-11 rounded-xl bg-brand-500/10 text-brand-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-                    <Phone className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <div className="text-xs text-slate-400">חיוג ישיר</div>
-                    <div className="font-bold text-base">{businessInfo.phone}</div>
-                  </div>
-                </a>
-
-                <a
-                  href={businessInfo.whatsappUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-start gap-4 p-4 rounded-2xl bg-emerald-950/30 border border-emerald-500/30 hover:border-emerald-500/60 transition-all text-white group"
-                >
-                  <div className="w-11 h-11 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-                    <MessageCircle className="w-5 h-5 fill-emerald-400" />
-                  </div>
-                  <div>
-                    <div className="text-xs text-emerald-300">וואטסאפ מהיר</div>
-                    <div className="font-bold text-base">שלח הודעה מיידית</div>
-                  </div>
-                </a>
-
-                <a
-                  href={`mailto:${businessInfo.email}`}
-                  className="flex items-start gap-4 p-4 rounded-2xl bg-slate-950/80 border border-slate-800 hover:border-brand-500/40 transition-all text-white group"
-                >
-                  <div className="w-11 h-11 rounded-xl bg-brand-500/10 text-brand-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-                    <Mail className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <div className="text-xs text-slate-400">דואר אלקטרוני</div>
-                    <div className="font-semibold text-sm">{businessInfo.email}</div>
-                  </div>
-                </a>
-
-                <div className="flex items-start gap-4 p-4 rounded-2xl bg-slate-950/80 border border-slate-800 text-white">
-                  <div className="w-11 h-11 rounded-xl bg-brand-500/10 text-brand-400 flex items-center justify-center shrink-0">
-                    <Clock className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <div className="text-xs text-slate-400">שעות פעילות</div>
-                    <div className="text-xs leading-relaxed mt-0.5">{businessInfo.workingHours}</div>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-4 p-4 rounded-2xl bg-slate-950/80 border border-slate-800 text-white">
-                  <div className="w-11 h-11 rounded-xl bg-brand-500/10 text-brand-400 flex items-center justify-center shrink-0">
-                    <MapPin className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <div className="text-xs text-slate-400">אזור פעילות</div>
-                    <div className="text-sm font-semibold">{businessInfo.area}</div>
-                  </div>
-                </div>
-              </div>
+          <div className="lg:col-span-4 space-y-5 text-sm">
+            <a href={`tel:${businessInfo.phone}`} className="flex items-center gap-3 text-ink hover:text-brand-700">
+              <Phone className="w-4 h-4 text-brand-700 shrink-0" />
+              <span className="font-semibold">{businessInfo.phone}</span>
+            </a>
+            <TrackedWhatsAppLink
+              href={businessInfo.whatsappUrl}
+              className="flex items-center gap-3 text-ink hover:text-brand-700"
+            >
+              <WhatsAppIcon className="w-4 h-4 text-emerald-600 shrink-0" />
+              <span className="font-semibold">וואטסאפ</span>
+            </TrackedWhatsAppLink>
+            <a href={`mailto:${businessInfo.email}`} className="flex items-center gap-3 text-ink hover:text-brand-700">
+              <Mail className="w-4 h-4 text-brand-700 shrink-0" />
+              <span>{businessInfo.email}</span>
+            </a>
+            <div className="flex items-start gap-3 text-ink-soft">
+              <Clock className="w-4 h-4 text-brand-700 shrink-0 mt-0.5" />
+              <span>{businessInfo.workingHours}</span>
+            </div>
+            <div className="flex items-start gap-3 text-ink-soft">
+              <MapPin className="w-4 h-4 text-brand-700 shrink-0 mt-0.5" />
+              <span>{businessInfo.area}</span>
             </div>
           </div>
 
-          {/* Form */}
-          <div className="lg:col-span-7">
+          <div className="lg:col-span-8">
             <ContactForm />
           </div>
         </div>

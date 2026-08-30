@@ -10,42 +10,51 @@ module.exports = {
     extend: {
       colors: {
         brand: {
-          50: '#f0f9ff',
-          100: '#e0f2fe',
-          200: '#bae6fd',
-          300: '#7dd3fc',
-          400: '#38bdf8',
-          500: '#0284c7',
-          600: '#0369a1',
-          700: '#075985',
-          800: '#0c4a6e',
-          900: '#082f49',
-          950: '#041d30',
+          50: '#eef4f8',
+          100: '#d5e4ee',
+          200: '#adc9dd',
+          300: '#7aa6c4',
+          400: '#4d82a6',
+          500: '#356789',
+          600: '#2a516e',
+          700: '#24435b',
+          800: '#21394c',
+          900: '#1f313f',
+          950: '#141f29',
         },
-        navy: {
-          800: '#111e38',
-          900: '#0a1128',
-          950: '#060a17',
+        surface: {
+          DEFAULT: '#f4f6f8',
+          muted: '#e8ecf0',
+          card: '#ffffff',
+        },
+        ink: {
+          DEFAULT: '#1a2330',
+          soft: '#3d4a5c',
+          muted: '#5c6b7e',
         },
         gold: {
-          400: '#fbbf24',
-          500: '#f59e0b',
-          600: '#d97706',
-        }
+          400: '#c9a227',
+          500: '#b8921f',
+          600: '#967818',
+        },
       },
       fontFamily: {
         heebo: ['var(--font-heebo)', 'sans-serif'],
       },
       animation: {
-        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-        'float': 'float 3s ease-in-out infinite',
+        'fade-up': 'fadeUp 0.7s ease-out both',
+        'fade-in': 'fadeIn 0.6s ease-out both',
       },
       keyframes: {
-        float: {
-          '0%, 100%': { transform: 'translateY(0)' },
-          '50%': { transform: 'translateY(-6px)' },
-        }
-      }
+        fadeUp: {
+          '0%': { opacity: '0', transform: 'translateY(16px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        fadeIn: {
+          '0%': { opacity: '0' },
+          '100%': { opacity: '1' },
+        },
+      },
     },
   },
   plugins: [],

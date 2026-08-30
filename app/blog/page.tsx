@@ -1,38 +1,40 @@
 import React from 'react';
-import { articles, businessInfo } from '@/data/siteData';
+import { businessInfo } from '@/data/siteData';
+import { getArticles } from '@/lib/articlesStore';
 import ArticleCard from '@/components/ArticleCard';
-import SectionHeading from '@/components/SectionHeading';
-import { Sparkles, BookOpen } from 'lucide-react';
+
+export const dynamic = 'force-dynamic';
 
 export const metadata = {
-  title: `מרכז מידע ומאמרים | ${businessInfo.name}`,
-  description: 'טיפים מקצועיים, מדריכים והסברים על ניקיון חניונים בלחץ מים גבוה, הכנת דירה למסירה מקבלן ובחירת חברת ניקיון למוסדות.',
+  title: `מאמרים`,
+  description: 'טיפים ומדריכים על ניקיון בלחץ מים גבוה, דירות לאחר מסירה וניקיון מוסדי.',
+  alternates: { canonical: '/blog' },
 };
 
-export default function BlogPage() {
+export default async function BlogPage() {
+  const articles = await getArticles();
+
   return (
-    <div className="py-12 space-y-16" dir="rtl">
-      {/* Top Banner */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-500/10 border border-brand-400/30 text-brand-300 text-xs sm:text-sm font-bold mb-4">
-          <BookOpen className="w-4 h-4 text-brand-400" />
-          <span>ידע מקצועי וטיפים</span>
+    <div className="pb-16" dir="rtl">
+      <section className="bg-white border-b border-[var(--line)] py-14 sm:py-16">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-ink mb-4">מאמרים</h1>
+          <p className="text-ink-soft text-lg leading-relaxed">
+            הסברים קצרים מהשטח — בלי מלל מיותר.
+          </p>
         </div>
-        <h1 className="text-3xl sm:text-5xl font-black text-white mb-6">
-          מרכז המידע והמאמרים של {businessInfo.name}
-        </h1>
-        <p className="text-slate-300 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed">
-          אספנו עבורכם מדריכים מקצועיים, טיפים לשמירה על נכסים וסקירות טכנולוגיות על שטיפה בלחץ מים גבוה וניקיון מוסדי.
-        </p>
       </section>
 
-      {/* Articles Grid */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {articles.map((art) => (
-            <ArticleCard key={art.slug} article={art} />
-          ))}
-        </div>
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        {articles.length === 0 ? (
+          <p className="text-ink-muted">עדיין אין מאמרים.</p>
+        ) : (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {articles.map((art) => (
+              <ArticleCard key={art.slug} article={art} />
+            ))}
+          </div>
+        )}
       </section>
     </div>
   );

@@ -1,0 +1,19 @@
+{
+  "totalPageViews": 12,
+  "totalWhatsAppClicks": 1,
+  "uniqueVisitors": [
+    "v_i4felidwdm_mt337j34",
+    "v_7tizoxj34cw_mt33anrz",
+    "test1"
+  ],
+  "pages": {
+    "/": 12
+  },
+  "whatsappByDay": {
+    "2026-08-21": 1
+  },
+  "viewsByDay": {
+    "2026-08-21": 12
+  },
+  "lastUpdated": "2026-08-21T15:48:16.642Z"
+}

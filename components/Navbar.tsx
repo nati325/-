@@ -3,8 +3,10 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Phone, MessageCircle, Menu, X, Sparkles, ChevronDown } from 'lucide-react';
+import { Phone, Menu, X, ChevronDown } from 'lucide-react';
 import { businessInfo, services } from '@/data/siteData';
+import WhatsAppIcon from '@/components/WhatsAppIcon';
+import TrackedWhatsAppLink from '@/components/TrackedWhatsAppLink';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -14,11 +16,7 @@ export default function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => {
-      if (window.scrollY > 20) {
-        setIsScrolled(true);
-      } else {
-        setIsScrolled(false);
-      }
+      setIsScrolled(window.scrollY > 20);
     };
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
@@ -32,37 +30,40 @@ export default function Navbar() {
     { name: 'צור קשר', href: '/contact' },
   ];
 
+  const isHome = pathname === '/';
+  const overHero = isHome && !isScrolled;
+
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
-          ? 'bg-slate-900/95 backdrop-blur-md shadow-lg shadow-black/20 border-b border-slate-800/80 py-3'
-          : 'bg-gradient-to-b from-slate-950/90 to-transparent py-4'
+        isScrolled || !isHome
+          ? 'bg-white/95 backdrop-blur-md shadow-sm border-b border-[var(--line)] py-3'
+          : 'bg-gradient-to-b from-black/50 to-transparent py-4'
       }`}
       dir="rtl"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
-          {/* Logo */}
-          <Link href="/" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-600 to-cyan-400 flex items-center justify-center text-white shadow-lg shadow-brand-500/25 group-hover:scale-105 transition-transform duration-200">
-              <Sparkles className="w-5 h-5" />
-            </div>
-            <div className="flex flex-col">
-              <span className="font-extrabold text-lg sm:text-xl text-white tracking-tight leading-none group-hover:text-brand-300 transition-colors">
-                {businessInfo.name}
-              </span>
-              <span className="text-[11px] text-slate-300 font-medium tracking-wide mt-1">
-                שירותי ניקיון בלחץ מים גבוה
-              </span>
-            </div>
+          <Link
+            href="/"
+            className={`flex flex-col group transition-opacity ${
+              overHero ? 'opacity-0 pointer-events-none' : 'opacity-100'
+            }`}
+            aria-hidden={overHero}
+            tabIndex={overHero ? -1 : undefined}
+          >
+            <span className="font-extrabold text-lg sm:text-xl tracking-tight leading-none text-ink group-hover:text-brand-700 transition-colors">
+              {businessInfo.name}
+            </span>
+            <span className="text-[11px] font-medium tracking-wide mt-1 text-ink-muted">
+              שירותי ניקיון בלחץ מים גבוה
+            </span>
           </Link>
 
-          {/* Desktop Navigation */}
           <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
             {navLinks.map((link) => {
               const isActive = pathname === link.href || (link.href !== '/' && pathname.startsWith(link.href));
-              
+
               if (link.hasDropdown) {
                 return (
                   <div
@@ -74,28 +75,31 @@ export default function Navbar() {
                     <Link
                       href={link.href}
                       className={`px-4 py-2 rounded-lg text-sm font-semibold flex items-center gap-1 transition-colors ${
-                        isActive
-                          ? 'text-brand-300 bg-brand-950/60 border border-brand-800/60'
-                          : 'text-slate-200 hover:text-white hover:bg-slate-800/60'
+                        overHero
+                          ? isActive
+                            ? 'text-white bg-white/15'
+                            : 'text-white/90 hover:text-white hover:bg-white/10'
+                          : isActive
+                            ? 'text-brand-700 bg-brand-50'
+                            : 'text-ink-soft hover:text-ink hover:bg-surface-muted'
                       }`}
                     >
                       {link.name}
                       <ChevronDown className="w-4 h-4" />
                     </Link>
 
-                    {/* Dropdown Menu */}
                     {servicesDropdown && (
-                      <div className="absolute top-full right-0 w-64 pt-2 shadow-2xl">
-                        <div className="bg-slate-900/98 backdrop-blur-xl border border-slate-800 rounded-xl p-2 shadow-xl shadow-black/40">
+                      <div className="absolute top-full right-0 w-64 pt-2 shadow-xl">
+                        <div className="bg-white border border-[var(--line)] rounded-xl p-2 shadow-lg">
                           {services.map((srv) => (
                             <Link
                               key={srv.slug}
                               href={`/services/${srv.slug}`}
-                              className="block px-3 py-2.5 rounded-lg text-sm text-slate-300 hover:text-white hover:bg-brand-900/50 transition-colors"
+                              className="block px-3 py-2.5 rounded-lg text-sm text-ink-soft hover:text-ink hover:bg-surface-muted transition-colors"
                               onClick={() => setServicesDropdown(false)}
                             >
                               <div className="font-medium">{srv.title}</div>
-                              <div className="text-xs text-slate-400 truncate">{srv.shortDesc}</div>
+                              <div className="text-xs text-ink-muted truncate">{srv.shortDesc}</div>
                             </Link>
                           ))}
                         </div>
@@ -110,9 +114,13 @@ export default function Navbar() {
                   key={link.name}
                   href={link.href}
                   className={`px-4 py-2 rounded-lg text-sm font-semibold transition-colors ${
-                    isActive
-                      ? 'text-brand-300 bg-brand-950/60 border border-brand-800/60'
-                      : 'text-slate-200 hover:text-white hover:bg-slate-800/60'
+                    overHero
+                      ? isActive
+                        ? 'text-white bg-white/15'
+                        : 'text-white/90 hover:text-white hover:bg-white/10'
+                      : isActive
+                        ? 'text-brand-700 bg-brand-50'
+                        : 'text-ink-soft hover:text-ink hover:bg-surface-muted'
                   }`}
                 >
                   {link.name}
@@ -121,31 +129,33 @@ export default function Navbar() {
             })}
           </nav>
 
-          {/* Action CTAs */}
           <div className="hidden sm:flex items-center gap-3">
             <a
               href={`tel:${businessInfo.phone}`}
-              className="flex items-center gap-2 px-3.5 py-2 rounded-xl text-slate-200 hover:text-white bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700/60 text-sm font-semibold transition-all shadow-sm"
+              className={`flex items-center gap-2 px-3.5 py-2 rounded-lg text-sm font-semibold transition-all ${
+                overHero
+                  ? 'text-white bg-white/10 hover:bg-white/20 border border-white/20'
+                  : 'text-ink-soft hover:text-ink bg-surface-muted hover:bg-surface border border-[var(--line)]'
+              }`}
             >
-              <Phone className="w-4 h-4 text-brand-400" />
+              <Phone className={`w-4 h-4 ${overHero ? 'text-white' : 'text-brand-600'}`} />
               <span>{businessInfo.phone}</span>
             </a>
 
-            <a
+            <TrackedWhatsAppLink
               href={businessInfo.whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-emerald-500 to-green-600 hover:from-emerald-600 hover:to-green-700 text-white text-sm font-bold shadow-lg shadow-emerald-900/30 transition-all hover:scale-102"
+              className="btn-whatsapp !px-4 !py-2 !text-sm"
             >
-              <MessageCircle className="w-4 h-4 fill-white" />
-              <span>וואטסאפ מהיר</span>
-            </a>
+              <WhatsAppIcon className="w-4 h-4" />
+              <span>וואטסאפ</span>
+            </TrackedWhatsAppLink>
           </div>
 
-          {/* Mobile Hamburger Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="p-2 rounded-xl text-slate-300 hover:text-white hover:bg-slate-800 focus:outline-none lg:hidden"
+            className={`p-2 rounded-lg focus:outline-none lg:hidden ${
+              overHero ? 'text-white hover:bg-white/10' : 'text-ink hover:bg-surface-muted'
+            }`}
             aria-label="פתח תפריט"
           >
             {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -153,9 +163,8 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* Mobile Drawer Menu */}
       {isOpen && (
-        <div className="lg:hidden bg-slate-900/98 backdrop-blur-xl border-b border-slate-800 px-4 pt-4 pb-6 mt-3 space-y-3">
+        <div className="lg:hidden bg-white border-b border-[var(--line)] px-4 pt-4 pb-6 mt-3 space-y-3 shadow-lg">
           <div className="flex flex-col space-y-1">
             {navLinks.map((link) => (
               <Link
@@ -164,8 +173,8 @@ export default function Navbar() {
                 onClick={() => setIsOpen(false)}
                 className={`px-4 py-2.5 rounded-lg text-base font-semibold ${
                   pathname === link.href
-                    ? 'text-brand-300 bg-brand-950/60 border border-brand-800/60'
-                    : 'text-slate-200 hover:text-white hover:bg-slate-800'
+                    ? 'text-brand-700 bg-brand-50'
+                    : 'text-ink-soft hover:text-ink hover:bg-surface-muted'
                 }`}
               >
                 {link.name}
@@ -173,41 +182,37 @@ export default function Navbar() {
             ))}
           </div>
 
-          {/* Mobile Services List */}
-          <div className="pt-2 border-t border-slate-800">
-            <div className="text-xs font-bold text-slate-400 px-4 mb-2">השירותים שלנו</div>
+          <div className="pt-2 border-t border-[var(--line)]">
+            <div className="text-xs font-bold text-ink-muted px-4 mb-2">השירותים שלנו</div>
             <div className="grid grid-cols-1 gap-1">
               {services.map((srv) => (
                 <Link
                   key={srv.slug}
                   href={`/services/${srv.slug}`}
                   onClick={() => setIsOpen(false)}
-                  className="px-4 py-2 rounded-lg text-sm text-slate-300 hover:text-white hover:bg-slate-800/70"
+                  className="px-4 py-2 rounded-lg text-sm text-ink-soft hover:text-ink hover:bg-surface-muted"
                 >
-                  • {srv.title}
+                  {srv.title}
                 </Link>
               ))}
             </div>
           </div>
 
-          {/* Mobile CTA Buttons */}
-          <div className="pt-3 border-t border-slate-800 flex flex-col gap-2">
+          <div className="pt-3 border-t border-[var(--line)] flex flex-col gap-2">
             <a
               href={`tel:${businessInfo.phone}`}
-              className="flex items-center justify-center gap-2 py-3 rounded-xl bg-slate-800 text-white font-semibold text-sm border border-slate-700"
+              className="btn-secondary w-full"
             >
-              <Phone className="w-4 h-4 text-brand-400" />
-              <span>חיוג מיידי: {businessInfo.phone}</span>
+              <Phone className="w-4 h-4 text-brand-600" />
+              <span>חיוג: {businessInfo.phone}</span>
             </a>
-            <a
+            <TrackedWhatsAppLink
               href={businessInfo.whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 py-3 rounded-xl bg-emerald-600 text-white font-bold text-sm shadow-md"
+              className="btn-whatsapp w-full"
             >
-              <MessageCircle className="w-4 h-4 fill-white" />
-              <span>פנייה ישירה בוואטסאפ</span>
-            </a>
+              <WhatsAppIcon className="w-4 h-4" />
+              <span>פנייה בוואטסאפ</span>
+            </TrackedWhatsAppLink>
           </div>
         </div>
       )}

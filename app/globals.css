@@ -2,6 +2,18 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --surface: #f4f6f8;
+  --surface-muted: #e8ecf0;
+  --surface-card: #ffffff;
+  --ink: #1a2330;
+  --ink-soft: #3d4a5c;
+  --ink-muted: #5c6b7e;
+  --brand: #2a516e;
+  --brand-strong: #1f313f;
+  --line: #d5dde5;
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
@@ -9,10 +21,33 @@
   }
 
   body {
-    background-color: #030712;
-    color: #f8fafc;
+    background-color: var(--surface);
+    color: var(--ink);
     font-family: var(--font-heebo), sans-serif;
     -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background: #adc9dd;
+    color: #141f29;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm transition-colors;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-white hover:bg-surface-muted text-ink font-bold text-sm border border-[var(--line)] transition-colors;
+  }
+
+  .btn-whatsapp {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm transition-colors;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 rounded-lg bg-white border border-[var(--line)] text-ink placeholder:text-ink-muted/60 text-sm focus:outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 transition-all;
   }
 }
 
@@ -20,23 +55,23 @@
 .prose-custom h2 {
   font-size: 1.5rem;
   font-weight: 800;
-  color: #ffffff;
+  color: var(--ink);
   margin-top: 2rem;
   margin-bottom: 1rem;
-  border-right: 4px solid #0284c7;
+  border-right: 4px solid var(--brand);
   padding-right: 0.75rem;
 }
 
 .prose-custom h3 {
   font-size: 1.25rem;
   font-weight: 700;
-  color: #f1f5f9;
+  color: var(--ink);
   margin-top: 1.5rem;
   margin-bottom: 0.75rem;
 }
 
 .prose-custom p {
-  color: #cbd5e1;
+  color: var(--ink-soft);
   line-height: 1.75;
   margin-bottom: 1rem;
   font-size: 1rem;
@@ -46,14 +81,14 @@
   list-style-type: disc;
   list-style-position: inside;
   margin-bottom: 1rem;
-  color: #cbd5e1;
+  color: var(--ink-soft);
 }
 
 .prose-custom ol {
   list-style-type: decimal;
   list-style-position: inside;
   margin-bottom: 1rem;
-  color: #cbd5e1;
+  color: var(--ink-soft);
 }
 
 /* Custom Scrollbar */
@@ -62,14 +97,14 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #020617;
+  background: #e8ecf0;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #1e293b;
+  background: #9aabbc;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #0284c7;
+  background: #2a516e;
 }

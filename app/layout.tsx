@@ -1,10 +1,10 @@
 import type { Metadata } from 'next';
 import { Heebo } from 'next/font/google';
 import './globals.css';
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/Footer';
-import WhatsAppButton from '@/components/WhatsAppButton';
+import SiteChrome from '@/components/SiteChrome';
+import JsonLd from '@/components/JsonLd';
 import { businessInfo } from '@/data/siteData';
+import { getSiteUrl } from '@/lib/siteUrl';
 
 const heebo = Heebo({
   subsets: ['hebrew', 'latin'],
@@ -13,8 +13,14 @@ const heebo = Heebo({
   display: 'swap',
 });
 
+const siteUrl = getSiteUrl();
+
 export const metadata: Metadata = {
-  title: `${businessInfo.name} | שירותי ניקיון מתקדמים בלחץ מים גבוה`,
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: `${businessInfo.name} | שירותי ניקיון מתקדמים בלחץ מים גבוה`,
+    template: `%s | ${businessInfo.name}`,
+  },
   description: businessInfo.overview,
   keywords: [
     'ניקיון חניונים',
@@ -26,9 +32,14 @@ export const metadata: Metadata = {
     'עידן פתרונות ויזמות',
   ],
   authors: [{ name: businessInfo.name }],
+  alternates: {
+    canonical: '/',
+  },
   openGraph: {
     title: `${businessInfo.name} | שירותי ניקיון מתקדמים בלחץ מים גבוה`,
     description: businessInfo.overview,
+    url: siteUrl,
+    siteName: businessInfo.name,
     images: [
       {
         url: businessInfo.coverImage,
@@ -40,6 +51,16 @@ export const metadata: Metadata = {
     locale: 'he_IL',
     type: 'website',
   },
+  twitter: {
+    card: 'summary_large_image',
+    title: `${businessInfo.name} | שירותי ניקיון בלחץ מים גבוה`,
+    description: businessInfo.overview,
+    images: [businessInfo.coverImage],
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({
@@ -49,13 +70,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="he" dir="rtl" className={`${heebo.variable}`}>
-      <body className="bg-slate-950 text-slate-100 min-h-screen flex flex-col font-heebo">
-        <Navbar />
-        <main className="flex-1 pt-16">
-          {children}
-        </main>
-        <Footer />
-        <WhatsAppButton />
+      <body className="bg-surface text-ink min-h-screen flex flex-col font-heebo">
+        <JsonLd />
+        <SiteChrome>{children}</SiteChrome>
       </body>
     </html>
   );

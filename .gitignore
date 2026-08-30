@@ -27,6 +27,10 @@ yarn-error.log*
 .env*.local
 .env
 
+# uploaded article images (keep folder)
+/public/uploads/*
+!/public/uploads/.gitkeep
+
 # vercel
 .vercel
 
