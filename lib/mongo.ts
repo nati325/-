@@ -2,7 +2,10 @@ import { MongoClient, Db, Binary, ObjectId } from 'mongodb';
 
 const uri = process.env.MONGODB_URI || '';
 
-let clientPromise: Promise<MongoClient> | null = null;
+declare global {
+  // eslint-disable-next-line no-var
+  var _mongoClientPromise: Promise<MongoClient> | undefined;
+}
 
 export function isMongoEnabled() {
   return Boolean(uri);
@@ -12,11 +15,22 @@ function getClientPromise() {
   if (!uri) {
     throw new Error('MONGODB_URI is not set');
   }
-  if (!clientPromise) {
-    const client = new MongoClient(uri);
-    clientPromise = client.connect();
+
+  if (!global._mongoClientPromise) {
+    const client = new MongoClient(uri, {
+      // Avoid IPv6 / dual-stack TLS handshake failures on some serverless hosts (Vercel)
+      autoSelectFamily: false,
+      maxPoolSize: 1,
+      minPoolSize: 0,
+      serverSelectionTimeoutMS: 8000,
+      connectTimeoutMS: 8000,
+      socketTimeoutMS: 20000,
+      maxIdleTimeMS: 10000,
+    });
+    global._mongoClientPromise = client.connect();
   }
-  return clientPromise;
+
+  return global._mongoClientPromise;
 }
 
 export async function getDb(): Promise<Db> {
