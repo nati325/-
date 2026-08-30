@@ -1,17 +1,20 @@
 export function getSiteUrl() {
-  const fromEnv = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, '');
-  if (fromEnv) return fromEnv;
+  const clean = (value: string) => value.trim().replace(/\/$/, '');
 
-  // Prefer the stable production hostname over ephemeral preview deployment URLs
-  const productionHost = process.env.VERCEL_PROJECT_PRODUCTION_URL?.replace(/\/$/, '');
-  if (productionHost) {
-    return productionHost.startsWith('http')
-      ? productionHost
-      : `https://${productionHost}`;
+  const fromEnv = process.env.NEXT_PUBLIC_SITE_URL;
+  if (fromEnv?.trim()) {
+    return clean(fromEnv);
   }
 
-  if (process.env.VERCEL_URL) {
-    return `https://${process.env.VERCEL_URL.replace(/\/$/, '')}`;
+  // Prefer the stable production hostname over ephemeral preview deployment URLs
+  const productionHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+  if (productionHost?.trim()) {
+    const host = clean(productionHost);
+    return host.startsWith('http') ? host : `https://${host}`;
+  }
+
+  if (process.env.VERCEL_URL?.trim()) {
+    return `https://${clean(process.env.VERCEL_URL)}`;
   }
 
   return 'http://localhost:3011';

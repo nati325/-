@@ -6,7 +6,7 @@ import { getSiteUrl } from '@/lib/siteUrl';
 export const dynamic = 'force-dynamic';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const base = getSiteUrl();
+  const base = getSiteUrl().trim();
   const now = new Date();
   const articles = await getArticles();
 
@@ -32,5 +32,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.75,
   }));
 
-  return [...staticPages, ...servicePages, ...articlePages];
+  return [...staticPages, ...servicePages, ...articlePages].map((entry) => ({
+    ...entry,
+    url: entry.url.trim(),
+  }));
 }
