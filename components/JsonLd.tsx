@@ -11,7 +11,7 @@ export default function JsonLd() {
     name: businessInfo.name,
     description: businessInfo.overview,
     url: base,
-    image: businessInfo.coverImage,
+    image: `${base}/og.jpg`,
     telephone: businessInfo.rawPhone,
     email: businessInfo.email,
     areaServed: {

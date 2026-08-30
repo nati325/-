@@ -42,10 +42,10 @@ export const metadata: Metadata = {
     siteName: businessInfo.name,
     images: [
       {
-        url: businessInfo.coverImage,
+        url: '/og.jpg',
         width: 1200,
         height: 630,
-        alt: businessInfo.name,
+        alt: `${businessInfo.name} — ניקיון בלחץ מים גבוה`,
       },
     ],
     locale: 'he_IL',
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: `${businessInfo.name} | שירותי ניקיון בלחץ מים גבוה`,
     description: businessInfo.overview,
-    images: [businessInfo.coverImage],
+    images: ['/og.jpg'],
   },
   robots: {
     index: true,
