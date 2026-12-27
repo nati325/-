@@ -17,5 +17,10 @@ export function getSiteUrl() {
     return `https://${clean(process.env.VERCEL_URL)}`;
   }
 
+  // Netlify sets URL to the site's main address (NETLIFY at build time, SITE_ID at runtime)
+  if ((process.env.NETLIFY || process.env.SITE_ID) && process.env.URL?.trim()) {
+    return clean(process.env.URL);
+  }
+
   return 'http://localhost:3011';
 }
