@@ -4,3 +4,5 @@
 
 [build.environment]
   NODE_VERSION = "22"
+  # MONGODB_DB is only the database name, which the code also uses as a default
+  SECRETS_SCAN_OMIT_KEYS = "MONGODB_DB"
